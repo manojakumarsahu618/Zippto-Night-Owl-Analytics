@@ -189,7 +189,7 @@ Developed a three-page interactive Power BI report to monitor business performan
 - Night vs day contribution per order
 - City-wise operational performance matrix
 
-![Night vs Day Operations](2Capture.png)
+![Night vs Day Operations](2Capture.PNG)
 
 ### Page 3 – City, Store and Profitability Analysis
 
@@ -209,7 +209,7 @@ Developed a three-page interactive Power BI report to monitor business performan
 - City-wise refund rate
 - Weekly night order trend
 
-![Profitability Analysis](3Capture.png)
+![Profitability Analysis](3Capture.PNG)
 
 ### Interactive Filters
 
