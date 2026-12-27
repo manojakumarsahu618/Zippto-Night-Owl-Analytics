@@ -95,7 +95,7 @@ Key activities:
 - Prepared store-night cost data, including eligible store-nights with zero orders.
 - Exported cleaned datasets for SQL and Power BI analysis.
 
- **Cleaned datasets:** [Zippto Cleaned files](https://drive.google.com/drive/u/0/folders/1rFccBRdfwv4uWkqRbJENO8lr9GhKNssv).
+ **Cleaned datasets:** [Zippto Cleaned files](cleaned_by_ipynb.zip).
 
 ## SQL Business Analysis – 12 Business Questions
 
