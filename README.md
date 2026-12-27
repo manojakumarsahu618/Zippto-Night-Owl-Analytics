@@ -169,8 +169,7 @@ Developed a three-page interactive Power BI report to monitor business performan
 - Night vs day order distribution
 - City-wise contribution
 
-![Executive Overview](1Capture.png)
-
+![Executive Overview](1Capture.PNG)
 ### Page 2 – Night vs Day Operations
 
 **KPIs**
