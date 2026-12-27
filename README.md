@@ -48,6 +48,7 @@ The key business challenges include:
 ## Dataset Description
 
 The project uses the following datasets:
+**Raw Datasets:** [Zippto raw files](https://drive.google.com/drive/u/0/folders/1rFccBRdfwv4uWkqRbJENO8lr9GhKNssv).
 
 | Dataset | Description |
 |---|---|
@@ -94,7 +95,7 @@ Key activities:
 - Prepared store-night cost data, including eligible store-nights with zero orders.
 - Exported cleaned datasets for SQL and Power BI analysis.
 
-- **Cleaned dataset:** [Zippto Cleaned file](https://drive.google.com/drive/u/0/folders/1rFccBRdfwv4uWkqRbJENO8lr9GhKNssv).
+ **Cleaned datasets:** [Zippto Cleaned files](https://drive.google.com/drive/u/0/folders/1rFccBRdfwv4uWkqRbJENO8lr9GhKNssv).
 
 ## SQL Business Analysis – 12 Business Questions
 
@@ -168,7 +169,7 @@ Developed a three-page interactive Power BI report to monitor business performan
 - Night vs day order distribution
 - City-wise contribution
 
-![Executive Overview](powerbi/screenshots/page1_executive_overview.png)
+![Executive Overview](1Capture.png)
 
 ### Page 2 – Night vs Day Operations
 
@@ -189,7 +190,7 @@ Developed a three-page interactive Power BI report to monitor business performan
 - Night vs day contribution per order
 - City-wise operational performance matrix
 
-![Night vs Day Operations](powerbi/screenshots/page2_night_day_operations.png)
+![Night vs Day Operations](2Capture.png)
 
 ### Page 3 – City, Store and Profitability Analysis
 
@@ -209,7 +210,7 @@ Developed a three-page interactive Power BI report to monitor business performan
 - City-wise refund rate
 - Weekly night order trend
 
-![Profitability Analysis](powerbi/screenshots/page3_profitability_analysis.png)
+![Profitability Analysis](3Capture.png)
 
 ### Interactive Filters
 
