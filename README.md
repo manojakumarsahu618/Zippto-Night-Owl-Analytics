@@ -133,18 +133,18 @@ The following table records the final results produced by the SQL queries. Popul
 
 | No. | Result / KPI | Actual Result |
 |---|---|---|
-| 1 | Total delivered orders (16 weeks) | [317K orders] |
-| 2 | City-wise net GMV and rank | [Bengaluru ranks 1st with 60.68M, Mumbai ranks 2nd with 54.56M, Gurugram ranks 3rd with 32.27M, Hyderabad ranks 4th with 31.72M] |
-| 3 | Night order share (%) | [24% displayed] |
-| 4 | Night AOV vs Day AOV | [Night: ₹562.99 ; Day: ₹567.86] |
-| 5 | Night vs Day on-time delivery (%) | [Night: 68% ; Day: 68%] |
-| 6 | Night vs Day contribution per order | [Night: ₹43.29 ; Day: ₹94.21] |
-| 7 | City with lowest night contribution per order | [City is Hyderabad with ₹31.53] |
-| 8 | Night repeat rate (%) | [66% displayed] |
-| 9 | Night vs Day refund rate (%) | [Dashboard displays 0.00 overall; separate night/day result also displays 0.00] |
-| 10 | Exact duplicate rows removed | [1133 rows] |
-| 11 | Raw UTC-stamped timestamp rows | [102044 rows] |
-| 12 | Free-delivery vs control night orders per assigned user and lift (%) | [3% vs 101%] |
+| 1 | Total delivered orders (16 weeks) | 317K orders |
+| 2 | City-wise net GMV and rank | Bengaluru ranks 1st with 60.68M, Mumbai ranks 2nd with 54.96M, Gurugram ranks 3rd with 32.27M, Hyderabad ranks 4th with 31.72M |
+| 3 | Night order share (%) | 24% displayed |
+| 4 | Night AOV vs Day AOV | Night: ₹562.99 ; Day: ₹567.86 |
+| 5 | Night vs Day on-time delivery (%) | Night: 68% ; Day: 68% |
+| 6 | Night vs Day contribution per order | Night: ₹43.29 ; Day: ₹94.21 |
+| 7 | City with lowest night contribution per order | City is Hyderabad with ₹31.53 |
+| 8 | Night repeat rate (%) | 66% displayed |
+| 9 | Night vs Day refund rate (%) | Dashboard displays 0.00 overall; separate night/day result also displays 0.00 |
+| 10 | Exact duplicate rows removed | 1133 rows |
+| 11 | Raw UTC-stamped timestamp rows | 102044 rows |
+| 12 | Free-delivery vs control night orders per assigned user and lift (%) | 3% vs 101% |
 
 Detailed SQL queries and their outputs are documented in the `sql/` and `reports/` folders.
 
