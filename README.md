@@ -133,18 +133,18 @@ The following table records the final results produced by the SQL queries. Popul
 
 | No. | Result / KPI | Actual Result |
 |---|---|---|
-| 1 | Total delivered orders (16 weeks) | [Insert result] |
-| 2 | City-wise net GMV and rank | [Insert city ranking table] |
-| 3 | Night order share (%) | [Insert result] |
-| 4 | Night AOV vs Day AOV | [Insert both results] |
-| 5 | Night vs Day on-time delivery (%) | [Insert both results] |
-| 6 | Night vs Day contribution per order | [Insert both results] |
-| 7 | City with lowest night contribution per order | [Insert city and value] |
-| 8 | Night repeat rate (%) | [Insert result] |
-| 9 | Night vs Day refund rate (%) | [Insert both results] |
-| 10 | Exact duplicate rows removed | [Insert result] |
-| 11 | Raw UTC-stamped timestamp rows | [Insert result] |
-| 12 | Free-delivery vs control night orders per assigned user and lift (%) | [Insert results] |
+| 1 | Total delivered orders (16 weeks) | [317K orders] |
+| 2 | City-wise net GMV and rank | [Bengaluru ranks 1st with 60.68M, Mumbai ranks 2nd with 54.56M, Gurugram ranks 3rd with 32.27M, Hyderabad ranks 4th with 31.72M] |
+| 3 | Night order share (%) | [24% displayed] |
+| 4 | Night AOV vs Day AOV | [Night: ₹562.99 ; Day: ₹567.86] |
+| 5 | Night vs Day on-time delivery (%) | [Night: 68% ; Day: 68%] |
+| 6 | Night vs Day contribution per order | [Night: ₹43.29 ; Day: ₹94.21] |
+| 7 | City with lowest night contribution per order | [City is Hyderabad with ₹31.53] |
+| 8 | Night repeat rate (%) | [66% displayed] |
+| 9 | Night vs Day refund rate (%) | [Dashboard displays 0.00 overall; separate night/day result also displays 0.00] |
+| 10 | Exact duplicate rows removed | [1133 rows] |
+| 11 | Raw UTC-stamped timestamp rows | [102044 rows] |
+| 12 | Free-delivery vs control night orders per assigned user and lift (%) | [3% vs 101%] |
 
 Detailed SQL queries and their outputs are documented in the `sql/` and `reports/` folders.
 
